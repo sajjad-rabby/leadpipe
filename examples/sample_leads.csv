@@ -1,0 +1,34 @@
+name,business_name,email,phone,website,city,country,source,stage,tags,notes,employee_count,last_activity_days,opted_out
+Priya Raman,Northgate Dental,priya@northgatedental.co.uk,+44 20 7946 1000,https://northgatedental.co.uk,Manchester,UK,website_form,new,,Inbound enquiry via website form.,5,4,no
+Priya Raman,Northgate Dental,PRIYA@NORTHGATEDENTAL.CO.UK,+44 20 7946 1000,https://northgatedental.co.uk,Manchester,UK,google_maps,new,,Found on Google Maps.,5,7,no
+Priya Raman,Northgate Dental,priya@gmail.com,,,Manchester,UK,website_form,new,,Submitted the form with only an email.,,,no
+Tom Whitfield,Bramble & Co Accountants,tom@brambleco.co.uk,,,Leeds,UK,website_form,new,budget-holder,Submitted the contact form.,18,9,no
+Sofia Marchetti,The Copper Kettle,sofia@copperkettle.co.uk,+44 131 496 1002,https://copperkettle.co.uk,Bristol,UK,referral,contacted,multi-site,Inbound enquiry via referral.,12,120,no
+Daniel Okafor,Harbour Point Clinic,,+44 117 496 1003,https://harbourpoint.clinic,Brighton,UK,google_maps,new,budget-holder,Found on Google Maps.,8,21,no
+Daniel Okafor,Harbour Point Clinic,DANIEL@HARBOURPOINT.CLINIC,+44 117 496 1003,https://harbourpoint.clinic,Brighton,UK,google_maps,new,budget-holder,Found on Google Maps.,8,15,no
+,Redfern Legal,,,,Sheffield,UK,cold_outreach,new,,Business name only.,,,no
+Marta Kowalczyk,Willowbrook Interiors,marta@willowbrookinteriors.co.uk,+44 20 7946 1005,https://willowbrookinteriors.co.uk,Bath,UK,event,qualified,,Inbound enquiry via event.,25,31,no
+James Faulkner,Ironwood Logistics,james@ironwoodlogistics.co.uk,,,Hull,UK,paid_ad,new,multi-site,Submitted the contact form.,25,12,no
+James Faulkner,Ironwood Logistics,JAMES@IRONWOODLOGISTICS.CO.UK,+44 161 496 1006,https://ironwoodlogistics.co.uk,Hull,UK,google_maps,new,multi-site,Found on Google Maps.,25,15,no
+James Faulkner,Ironwood Logistics,james@gmail.com,,,Hull,UK,website_form,new,,Submitted the form with only an email.,,,no
+Aisha Bello,Cedar House B&B,aisha@cedarhouse.co.uk,+44 131 496 1007,https://cedarhouse.co.uk,Edinburgh,UK,cold_outreach,new,budget-holder,Inbound enquiry via cold outreach.,3,180,no
+Lucas Moreau,Silverbrook Recruitment,,+44 117 496 1008,https://silverbrookrecruit.co.uk,Birmingham,UK,website_form,new,budget-holder,Found on Google Maps.,25,21,no
+,Marchfield Fitness,,,,Cardiff,UK,cold_outreach,new,,Business name only.,,,no
+Nina Petrova,Marchfield Fitness,NINA@MARCHFIELDFITNESS.CO.UK,+44 29 2018 1009,https://marchfieldfitness.co.uk,Cardiff,UK,google_maps,new,saas;enterprise,Found on Google Maps.,12,7,no
+Owen Blackwood,Pinewood Joinery,owen@pinewoodjoinery.co.uk,+44 20 7946 1010,https://pinewoodjoinery.co.uk,Norwich,UK,referral,engaged,budget-holder,Inbound enquiry via referral.,12,2,no
+Fatima Zahra,Cardinal Print Studio,fatima@cardinalprint.co.uk,,,Newcastle,UK,google_maps,new,,Submitted the contact form.,25,0,no
+Erik Lindqvist,Elm Grove Nursery,erik@elmgrovenursery.co.uk,+44 131 496 1012,https://elmgrovenursery.co.uk,Oxford,UK,linkedin,new,saas;enterprise,Inbound enquiry via linkedin.,5,95,no
+Erik Lindqvist,Elm Grove Nursery,ERIK@ELMGROVENURSERY.CO.UK,+44 131 496 1012,https://elmgrovenursery.co.uk,Oxford,UK,google_maps,new,saas;enterprise,Found on Google Maps.,5,4,no
+Erik Lindqvist,Elm Grove Nursery,erik@gmail.com,,,Oxford,UK,website_form,new,,Submitted the form with only an email.,,,no
+Chloe Dubois,Quayside Coffee,,+44 117 496 1013,https://quaysidecoffee.co.uk,Liverpool,UK,event,new,saas,Found on Google Maps.,12,15,no
+,Beacon Hill Physio,,,,Glasgow,UK,cold_outreach,new,,Business name only.,,,no
+Grace Okonkwo,Thornbury Veterinary,grace@thornburyvet.co.uk,+44 20 7946 1015,https://thornburyvet.co.uk,Plymouth,UK,cold_outreach,contacted,,Inbound enquiry via cold outreach.,25,1,no
+Grace Okonkwo,Thornbury Veterinary,GRACE@THORNBURYVET.CO.UK,+44 20 7946 1015,https://thornburyvet.co.uk,Plymouth,UK,google_maps,new,,Found on Google Maps.,25,4,no
+Marta Nowak,Oakfield Electrical,marta@oakfieldelectrical.co.uk,,,Plymouth,UK,website_form,new,multi-site,Submitted the contact form.,5,22,no
+Yusuf Demir,Westbourne Architects,yusuf@westbournearch.co.uk,+44 131 496 1017,https://westbournearch.co.uk,London,UK,website_form,qualified,,Inbound enquiry via website form.,3,150,no
+Priya Raman,Clearwater Plumbing,,+44 117 496 1018,https://clearwaterplumbing.co.uk,London,UK,referral,new,budget-holder,Found on Google Maps.,40,31,no
+Priya Raman,Clearwater Plumbing,PRIYA@CLEARWATERPLUMBING.CO.UK,+44 117 496 1018,https://clearwaterplumbing.co.uk,London,UK,google_maps,new,budget-holder,Found on Google Maps.,40,25,no
+Priya Raman,Clearwater Plumbing,priya@gmail.com,,,London,UK,website_form,new,,Submitted the form with only an email.,,,no
+,Foxglove Florists,,,,York,UK,cold_outreach,new,,Business name only.,,,no
+Mark Ellery,Ellery Insurance,mark@elleryinsurance.co.uk,+44 20 7000 0001,https://elleryinsurance.co.uk,London,UK,event,contacted,,Asked not to be contacted again.,30,4,yes
+Sara Nowak,Nowak Design,sara@nowakdesign.co.uk,+44 20 7000 0002,https://nowakdesign.co.uk,London,UK,paid_ad,new,,Unsubscribed from the newsletter.,6,2,yes
